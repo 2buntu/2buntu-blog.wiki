@@ -1,0 +1,1 @@
+Welcome to the 2buntu-Django-Blog wiki!
