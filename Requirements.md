@@ -6,7 +6,11 @@ In order to deploy 2buntu, you will need:
      - Apache with mod_wsgi
      - nginx with uwsgi
 
-You will also need the following Python packages installed:
+*Note: You do not need a WSGI-compliant server if you are simply developing locally.*
+
+### Python Packages
+
+You will need the following Python packages installed:
 
  - [Django](https://pypi.python.org/pypi/Django)
  - [psycopg2](https://pypi.python.org/pypi/psycopg2)
@@ -15,3 +19,7 @@ You will also need the following Python packages installed:
  - [django-widget-tweaks](https://pypi.python.org/pypi/django-widget-tweaks)
  - [PIL](https://pypi.python.org/pypi/PIL) or [Pillow](https://pypi.python.org/pypi/Pillow)
  - [python-dateutil](https://pypi.python.org/pypi/python-dateutil)
+
+The following Python packages are optional:
+
+ - [django-debug-toolbar](https://pypi.python.org/pypi/django-debug-toolbar)
