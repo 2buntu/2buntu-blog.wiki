@@ -19,6 +19,7 @@ You will need the following Python packages installed:
  - [django-widget-tweaks](https://pypi.python.org/pypi/django-widget-tweaks)
  - [PIL](https://pypi.python.org/pypi/PIL) or [Pillow](https://pypi.python.org/pypi/Pillow)
  - [python-dateutil](https://pypi.python.org/pypi/python-dateutil)
+ - [python-twitter](https://pypi.python.org/pypi/python-twitter)
 
 The following Python packages are optional:
 
