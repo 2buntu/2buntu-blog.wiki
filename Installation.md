@@ -58,3 +58,25 @@ The instructions below assume that you are running Ubuntu 12.04 LTS.
         ./manage.py runserver
 
    Point your web browser to http://127.0.0.1:8000/
+
+### Twitter Integration (Optional)
+
+ 1. Head over to https://apps.twitter.com and create your app. (The callback URL field can be left empty)
+ 
+ 2. Change the permissions of the app to `read and write`.
+ 
+ [![change-perms-1](http://i.imgur.com/qt2YES8l.png)](http://i.imgur.com/qt2YES8.png)
+ 
+ [![change-perms-2](http://i.imgur.com/DTZMBAsl.png)](http://i.imgur.com/DTZMBAs.png)
+ 
+ 3. Generate an Access Token.
+ 
+ [![gen-access-token](http://i.imgur.com/CMbuFOql.png)](http://i.imgur.com/CMbuFOq.png)
+ 
+ 4. Copy the `API Key` and `API Secret` codes and paste them as values to the `consumer_key` and `consumer_secret` in the `TWITTER` section of `local_settings.py`
+ 
+ 5. Copy the `Access Token Key` and `Access Token Secret` codes and paste them as values to the `access_token_key` and `access_token_secret` in the `TWITTER` section of `local_settings.py`
+ 
+ [![keys-screenshot](http://i.imgur.com/CMbuFOql.png)](http://i.imgur.com/CMbuFOq.png) 
+ 
+ 6. Save the `local_settings.py` file.
