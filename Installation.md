@@ -44,14 +44,9 @@ The instructions below assume that you are running Ubuntu 12.04 LTS.
 
 8. Synchronize the database and perform all migrations using the following command:
 
-        ./manage.py syncdb
         ./manage.py migrate
 
-   If you are prompted to create a superuser, enter "no".
-
-9. Create a superuser with the following command:
-
-        ./manage.py createsuperuser
+   If you are prompted to create a superuser, follow the prompts.
 
 10. Launch the development server by running the following command:
 
