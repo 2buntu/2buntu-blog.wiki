@@ -42,7 +42,9 @@ The instructions below assume that you are running Ubuntu 12.04 LTS.
 
 7. Set a unique value for the `SECRET_KEY` setting.
 
-8. Synchronize the database and perform all migrations using the following command:
+8. Enable debugging by changing from `DEBUG = False` to `DEBUG = True` in `local_settings.py`.
+
+9. Synchronize the database and perform all migrations using the following command:
 
         ./manage.py migrate
 
