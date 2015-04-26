@@ -1,3 +1,5 @@
+> **Note:** this page is often out-of-date. Please consult `requirements.txt` for the latest list of required Python packages.
+
 In order to deploy 2buntu, you will need:
 
  - Python 2.7 or Python 3.4
